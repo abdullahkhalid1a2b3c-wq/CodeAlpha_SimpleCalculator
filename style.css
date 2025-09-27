@@ -1,0 +1,98 @@
+/* General body styling by making display flex*/
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #d7949e;
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #140204;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* Calculator box styling class*/
+.calculator {
+  width: 280px;
+  background: #130202;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Display screen styling class */
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #69ea48;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box; /* ensures padding doesn’t break width */
+}
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* General button styling  */
+button {
+  height: 55px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #e0e0e0;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #d4d4d4;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Special buttons */
+.operator {
+  background: #4cafef;
+  color: white;
+}
+
+.operator:hover {
+  background: #3799d4;
+}
+
+.equal {
+  background: #4caf50;
+  color: white;
+  grid-column: span 2;
+}
+
+.equal:hover {
+  background: #3e8e41;
+}
+
+.clear {
+  background: #f44336;
+  color: white;
+  grid-column: span 2;
+}
+
+.clear:hover {
+  background: #c62828;
+}
+
+}
